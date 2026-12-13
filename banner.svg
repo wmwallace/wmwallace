@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="William Wallace, Solutions Architect and Full-Stack Builder">
-  <title>William Wallace, Solutions Architect</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="William Wallace, Public Health, Strategy and Technology">
+  <title>William Wallace, Public Health · Strategy &amp; Technology</title>
 
   <defs>
     <style>
@@ -59,7 +59,7 @@
   </g>
 
   <!-- Content -->
-  <text class="eyebrow" x="96" y="128">SOLUTIONS ARCHITECT</text>
+  <text class="eyebrow" x="96" y="128">PUBLIC HEALTH · STRATEGY &amp; TECHNOLOGY</text>
   <text class="name" x="94" y="206">William Wallace</text>
   <line class="rule" x1="96" y1="240" x2="416" y2="240" />
   <text class="thesis" x="96" y="286">I dig into hard problems, weigh the alternatives,</text>
@@ -71,7 +71,7 @@
     <line class="tbrule" x1="880" y1="238" x2="1120" y2="238" />
     <line class="tbrule" x1="880" y1="280" x2="1120" y2="280" />
     <text class="block"  x="880" y="222">DISCIPLINE</text>
-    <text class="blockv" x="1120" y="222" text-anchor="end">FULL-STACK</text>
+    <text class="blockv" x="1120" y="222" text-anchor="end">PUBLIC HEALTH</text>
     <text class="block"  x="880" y="264">SHIPPED</text>
     <text class="blockv" x="1120" y="264" text-anchor="end">WEB · NATIVE</text>
     <text class="block"  x="880" y="306">BASED</text>
