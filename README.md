@@ -111,7 +111,7 @@ Sleep prevention so long agent runs do not die when the Mac idles. Built on a si
 
 ## Background
 
-My training is in public health (MPH, University of Washington), with six years in public health and state government. In the Washington State Parks Boating Program I lead strategy and analysis for four statewide programs, write requirements, evaluate vendors and tools, and build the workflows the programs run on. Before that, I was a shift lead at the CDC's Seattle Quarantine Station through the COVID-19 response.
+My training is in public health (MPH, University of Washington), with nearly seven years in public health and state government. In the Washington State Parks Boating Program I lead strategy and analysis for four statewide programs, write requirements, evaluate vendors and tools, and build the workflows the programs run on. Before that, I was a shift lead at the CDC's Seattle Quarantine Station through the COVID-19 response.
 
 That work is where I learned to take an operational mess apart and rebuild it as something that holds.
 
