@@ -6,11 +6,28 @@
 
 ---
 
-## Building in the open
+## About
+
+My training is in public health (MPH, University of Washington), and I have spent nearly seven years in public health and state government.
+
+At Washington State Parks I lead strategy and analysis for four statewide programs. I give leadership the analysis it needs to make a decision, then help turn that decision into a plan. Before that, I was a shift lead at the CDC's Seattle Quarantine Station through the COVID-19 response.
+
+Outside of work, I build software. I taught myself, and the projects below are where I learn.
+
+---
+
+## Projects
 
 ### [Kelvin](https://github.com/wmwallace/Kelvin) &nbsp; [![release](https://img.shields.io/github/v/release/wmwallace/Kelvin?style=flat-square&label=release&color=00f0ff&labelColor=09090b)](https://github.com/wmwallace/Kelvin/releases) &nbsp; <sub>open source · pre-alpha · <a href="https://www.usekelvin.app">usekelvin.app</a></sub>
 
-My first open-source project: an on-device photo editor for Mac, with an iPhone app in progress, designed and built solo from first commit to public release. Apple's Vision framework reads the photograph on-device, then a deterministic engine turns what it saw into three or four fully-formed candidate edits you choose between. No cloud, no account, nothing uploaded. Open source under AGPL-3.0, with signed, notarized builds downloadable from [usekelvin.app](https://www.usekelvin.app).
+A free, open-source photo editor for Mac, with an iPhone app in progress. It reads each photo on your own device and suggests three or four finished edits to choose from. No cloud, no account, nothing uploaded. This is my first open-source project, and I designed and built it on my own.
+
+One decision I'm glad I tested: I tried a large AI model against a simpler tool Apple already provides. The simpler tool gave better results and was far faster, so I dropped the model.
+
+<details>
+<summary><b>Technical details</b></summary>
+
+<br />
 
 | | |
 |---|---|
@@ -23,13 +40,18 @@ My first open-source project: an on-device photo editor for Mac, with an iPhone 
 
 <sub>Swift · SwiftUI · Core Image · Vision · Metal · XCTest</sub>
 
----
+<sub>Swift · SwiftUI · Core Image · Vision · Metal · XCTest</sub>
 
-## Built and running
+</details>
 
 ### [Trendy Tech Tribe](https://trendytechtribe.com)
 
-A technology publication covering AI, semiconductors, EVs, energy, and markets. Designed, built, and operated solo. The site is the surface; the engineering is everything holding it up.
+A technology publication covering AI, semiconductors, EVs, energy, and markets. I designed, built, and run it on my own. Every article is checked against its sources before it publishes.
+
+<details>
+<summary><b>Technical details</b></summary>
+
+<br />
 
 | | |
 |---|---|
@@ -39,17 +61,15 @@ A technology publication covering AI, semiconductors, EVs, energy, and markets. 
 | **Reach** | Structured data, news sitemaps, and search-console analysis driving discovery |
 | **Monetization** | Live display and affiliate placements, with consent management, ads.txt ownership, and disclosure compliance |
 
+</details>
+
 ### [williamlwallace.com](https://williamlwallace.com)
 
-Portfolio and résumé. Next.js 16, React 19, Tailwind 4. HMAC-signed session auth with httpOnly cookies and timing-safe comparison, serverless routes backed by Redis, and a `default-src 'self'` Content-Security-Policy with HSTS and `frame-ancestors 'none'`.
-
----
-
-## Shipped upstream
+My portfolio and résumé.
 
 ### [Claude Usage Tracker](https://github.com/hamed-elfayome/Claude-Usage-Tracker) &nbsp; [![stars](https://img.shields.io/github/stars/hamed-elfayome/Claude-Usage-Tracker?style=flat-square&label=stars&color=00f0ff&labelColor=09090b)](https://github.com/hamed-elfayome/Claude-Usage-Tracker)
 
-Credited contributor to a native macOS menu bar app in Swift and SwiftUI.
+A Mac menu bar app with more than 3,800 stars. I learned the Swift language to contribute to it. I found and fixed a crash, and five more of my contributions were accepted.
 
 > Popover layout-recursion crash on macOS 26/27 (PR #265): native popover animation fed an unbounded layout loop; replaced with a SwiftUI entrance animation + click-race debounce. Thanks **@Leewallace017**
 >
@@ -94,7 +114,10 @@ Sleep prevention so long agent runs do not die when the Mac idles. Built on a si
 
 ---
 
-## Stack
+<details>
+<summary><b>Tools and languages</b></summary>
+
+<br />
 
 | | |
 |---|---|
@@ -107,13 +130,7 @@ Sleep prevention so long agent runs do not die when the Mac idles. Built on a si
 | **Data** | GIS and spatial analysis · Data visualization · Analytics |
 | **Practice** | System design · Performance and cost optimization · Technical SEO · Security hardening |
 
----
-
-## Background
-
-My training is in public health (MPH, University of Washington), with nearly seven years in public health and state government. In the Washington State Parks Boating Program I lead strategy and analysis for four statewide programs, write requirements, evaluate vendors and tools, and build the workflows the programs run on. Before that, I was a shift lead at the CDC's Seattle Quarantine Station through the COVID-19 response.
-
-That work is where I learned to take an operational mess apart and rebuild it as something that holds.
+</details>
 
 <details>
 <summary><sub>A note on this profile</sub></summary>
