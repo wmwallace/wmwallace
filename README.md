@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/wmwallace/wmwallace/main/banner.svg" alt="William Wallace, Public Health, Strategy and Technology. I dig into hard problems, weigh the alternatives, and ship what wins on performance and cost." width="100%" />
+<img src="https://raw.githubusercontent.com/wmwallace/wmwallace/main/banner.svg" alt="William Wallace, Public Health, Strategy and Technology. I give leaders the analysis to decide, then help turn the decision into a plan." width="100%" />
 
 <br />
 

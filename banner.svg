@@ -62,8 +62,8 @@
   <text class="eyebrow" x="96" y="128">PUBLIC HEALTH · STRATEGY &amp; TECHNOLOGY</text>
   <text class="name" x="94" y="206">William Wallace</text>
   <line class="rule" x1="96" y1="240" x2="416" y2="240" />
-  <text class="thesis" x="96" y="286">I dig into hard problems, weigh the alternatives,</text>
-  <text class="thesis" x="96" y="314">and ship what wins on performance and cost.</text>
+  <text class="thesis" x="96" y="286">I give leaders the analysis to decide,</text>
+  <text class="thesis" x="96" y="314">then help turn the decision into a plan.</text>
 
   <!-- Title block, as on an engineering drawing -->
   <g>
