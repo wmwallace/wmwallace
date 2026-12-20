@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/wmwallace/wmwallace/main/banner.svg" alt="William Wallace, Public Health, Strategy and Technology. I give leaders the analysis to decide, then help turn the decision into a plan." width="100%" />
+<img src="https://raw.githubusercontent.com/wmwallace/wmwallace/main/banner.svg" alt="William Wallace, Public Health, Strategy and Technology. I help public agencies use data and community input to set priorities and put decisions into practice." width="100%" />
 
 <br />
 
